@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f4e79">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Sophiae 974">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icones/icone-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+  <meta name="format-detection" content="telephone=no">
+  <title>Prospection Sophiae Réunion</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="entete">
+    <h1>Prospection Sophiae Réunion</h1>
+    <nav class="onglets" role="tablist" aria-label="Sections">
+      <button type="button" role="tab" data-onglet="annuaire" aria-controls="panneau-annuaire">Annuaire</button>
+      <button type="button" role="tab" data-onglet="suivi" aria-controls="panneau-suivi">Suivi commercial <span class="compteur-onglet" id="compteur-suivi"></span><span class="alerte-onglet" id="alerte-retard" hidden></span></button>
+      <button type="button" role="tab" data-onglet="projets" aria-controls="panneau-projets">Gestion de projet <span class="compteur-onglet" id="compteur-projets"></span></button>
+    </nav>
+    <span class="pastille-hors-connexion" id="hors-connexion" hidden>Hors connexion</span>
+    <button type="button" class="bouton secondaire bouton-reglages" id="bouton-reglages">⚙︎ Réglages</button>
+  </header>
+
+  <div id="bandeau-maj" class="bandeaux" aria-live="polite" hidden></div>
+  <div id="bandeaux" class="bandeaux" aria-live="polite"></div>
+
+  <main>
+    <section id="panneau-annuaire" role="tabpanel" aria-label="Annuaire">
+      <p class="chargement">Chargement de l'annuaire…</p>
+    </section>
+
+    <section id="panneau-suivi" role="tabpanel" aria-label="Suivi commercial" hidden>
+      <p class="chargement">Chargement du suivi…</p>
+    </section>
+
+    <section id="panneau-projets" role="tabpanel" aria-label="Gestion de projet" hidden>
+      <p class="chargement">Chargement des projets…</p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    Annuaire : ministère de l'Éducation nationale, Licence Ouverte v2.0 (Etalab). Vos saisies restent sur cet appareil.
+  </footer>
+
+  <dialog id="fenetre" class="fenetre"></dialog>
+  <div id="message" class="message" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
